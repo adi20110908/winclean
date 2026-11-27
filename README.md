@@ -2,19 +2,19 @@
 
 Winclean is a portable Windows maintenance app with a searchable installed-app manager and a set of built-in Windows cleanup and system tools. It is distributed as a single `.exe`; there is no installer.
 
-Latest version: **v5.3.1**
+Latest version: **v5.4.0**
 
 [Download Winclean.exe](https://github.com/adi20110908/winclean/releases/latest) · [Browse the source](https://github.com/adi20110908/winclean)
 
 ## Interface
 
-Winclean opens on **Maintenance**. **Tools** is the other top-level tab; the app manager is not a separate main page. Its three sections are always available in one consistent tab bar:
+Winclean opens on **Maintenance**. **Tools** is the other top-level tab; the app manager is not a separate main page. Its three sections are always available in one consistent navigation bar:
 
 - **System tools** — Windows troubleshooting, repair and information tools.
-- **App manager** — searchable installed applications, uninstall and optional reviewed leftovers cleanup.
-- **Preferences** — accent-color chooser, display name, local rating and restart action.
+- **App manager** — searchable installed applications with All / Desktop / Store filters, uninstall and optional reviewed leftovers cleanup.
+- **Preferences** — 15-color accent swatch grid, display name, local data folder shortcut, local rating and restart action.
 
-The interface, app list and custom dialogs use a dark theme. The accent chooser shows color swatches for the 15 named colors from the original batch version. Display name and accent are saved for the current Windows user under `%LOCALAPPDATA%\Winclean`.
+The window, title bar, grouped action cards, tables, persistent bottom status bar and confirmation/report dialogs use a modern dark slate theme. The accent chooser displays clickable color swatches for the 15 named colors from the original batch version. Display name and accent are saved for the current Windows user under `%LOCALAPPDATA%\Winclean`.
 
 ## App manager
 
@@ -88,7 +88,7 @@ Winclean is written in C# with Windows Forms and built using the Windows .NET Fr
 powershell -NoProfile -ExecutionPolicy Bypass -File .\build.ps1
 ```
 
-The script creates `dist\Winclean.exe`. GUI source: [`src/Winclean.cs`](src/Winclean.cs). The original command-line implementation remains available in [`winclean.bat`](winclean.bat).
+The script creates `dist\Winclean.exe`. GUI source: [`src/Winclean.cs`](src/Winclean.cs). The original command-line implementation remains available in [`winclean-old.bat`](winclean-old.bat).
 
 ## Open source
 
@@ -98,7 +98,8 @@ Winclean is released under the [MIT License](LICENSE). Contributions and issue r
 
 | Version | Changes |
 |---|---|
-| **v5.3.1** | Fixed a startup crash in dark-theme application and verified the Maintenance/Tools navigation, app manager, and all 15 accent swatches on Windows. |
+| **v5.4.0** | Redesigned the complete Windows Forms UI with a dark title bar, custom flicker-free rounded cards and navigation, grouped Maintenance and System tools sections, source filters in App manager, a clickable 15-color swatch grid in Preferences, a global status bar with progress indicator, and custom dark dialogs. |
+| v5.3.1 | Fixed a startup crash in dark-theme application and verified the Maintenance/Tools navigation, app manager, and all 15 accent swatches on Windows. |
 | v5.2.0 | Reorganized the dark-themed interface with Maintenance and Tools; restored preferences and batch-era tools. |
 | v5.1.0 | Added the portable Windows GUI as the primary app: searchable installed-app list, confirmed interactive uninstall, opt-in reviewed leftovers cleanup with registry exports and Recycle Bin recovery, and Cleanup/Tools tabs. |
 | v4.5.0 | Added disk analysis, browser cache cleanup, Recycle Bin handling, network/restore/system information tools and driver backup to the batch utility. |
